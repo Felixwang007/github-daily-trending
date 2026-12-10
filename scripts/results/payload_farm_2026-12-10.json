@@ -1,0 +1,1797 @@
+{
+ "detail": [
+  {
+   "full": "larpcity/larp",
+   "stars": 14404,
+   "forks": 2309,
+   "assets": [],
+   "top_level": 19,
+   "commit_email_domain": "gmail.com",
+   "owner_since": "2026-12-07T00:32:56Z",
+   "owner_repos": 2
+  },
+  {
+   "full": "HKUDS/Game-Anything",
+   "stars": 4993,
+   "forks": 465,
+   "assets": [],
+   "top_level": 22,
+   "commit_email_domain": "connect.hku.hk",
+   "owner_since": "2022-11-14T08:19:56Z",
+   "owner_repos": 94
+  },
+  {
+   "full": "RitOnchain/awesome-claude-trading",
+   "stars": 3833,
+   "forks": 562,
+   "assets": [],
+   "top_level": 25,
+   "commit_email_domain": "gmail.com",
+   "owner_since": "2024-10-08T19:45:44Z",
+   "owner_repos": 2
+  },
+  {
+   "full": "MiniMax-AI/MFlashKV",
+   "stars": 2683,
+   "forks": 264,
+   "assets": [],
+   "top_level": 12,
+   "commit_email_domain": "gmail.com",
+   "owner_since": "2025-01-14T04:26:10Z",
+   "owner_repos": 45
+  },
+  {
+   "full": "Covex-Code/covex-neuron",
+   "stars": 2427,
+   "forks": 1222,
+   "assets": [],
+   "top_level": 19,
+   "commit_email_domain": "covexcode.com",
+   "owner_since": "2026-11-27T07:59:02Z",
+   "owner_repos": 1
+  },
+  {
+   "full": "xikhar/pixelcore",
+   "stars": 2287,
+   "forks": 195,
+   "assets": [],
+   "top_level": 5,
+   "commit_email_domain": "users.noreply.github.com",
+   "owner_since": "2025-06-11T19:20:20Z",
+   "owner_repos": 30
+  },
+  {
+   "full": "tiann/iDroid",
+   "stars": 1928,
+   "forks": 356,
+   "assets": [
+    {
+     "tag": "v0.2",
+     "name": "iDroid-v0.2.apk",
+     "size": 16803971,
+     "downloads": 2497
+    },
+    {
+     "tag": "v0.1",
+     "name": "iDroid-v0.1.apk",
+     "size": 16803971,
+     "downloads": 14040
+    }
+   ],
+   "top_level": 18,
+   "commit_email_domain": "gmail.com",
+   "owner_since": "2013-04-23T10:06:20Z",
+   "owner_repos": 150
+  },
+  {
+   "full": "sai2fast/zword",
+   "stars": 1905,
+   "forks": 227,
+   "assets": [
+    {
+     "tag": "v0.2.0",
+     "name": "linux-runtime-aarch64-unknown-linux-gnu.json",
+     "size": 490,
+     "downloads": 8
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "linux-runtime-x86_64-unknown-linux-gnu.json",
+     "size": 488,
+     "downloads": 9
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "qualification-aarch64-apple-darwin.json",
+     "size": 6256,
+     "downloads": 7
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "qualification-aarch64-pc-windows-msvc.json",
+     "size": 12738,
+     "downloads": 8
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "qualification-aarch64-unknown-linux-gnu.json",
+     "size": 5538,
+     "downloads": 7
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "qualification-status.json",
+     "size": 20679,
+     "downloads": 8
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "qualification-x86_64-apple-darwin.json",
+     "size": 6251,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "qualification-x86_64-pc-windows-msvc.json",
+     "size": 12733,
+     "downloads": 18
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "qualification-x86_64-unknown-linux-gnu.json",
+     "size": 5533,
+     "downloads": 4
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "SHA256SUMS",
+     "size": 2254,
+     "downloads": 162
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "verification-aarch64-apple-darwin.json",
+     "size": 6256,
+     "downloads": 5
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "verification-aarch64-pc-windows-msvc.json",
+     "size": 12738,
+     "downloads": 3
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "verification-aarch64-unknown-linux-gnu.json",
+     "size": 5538,
+     "downloads": 5
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "verification-x86_64-apple-darwin.json",
+     "size": 6251,
+     "downloads": 3
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "verification-x86_64-pc-windows-msvc.json",
+     "size": 12733,
+     "downloads": 13
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "verification-x86_64-unknown-linux-gnu.json",
+     "size": 5533,
+     "downloads": 5
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "zword-v0.2.0-aarch64-apple-darwin.tar.gz",
+     "size": 28655384,
+     "downloads": 42
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "zword-v0.2.0-aarch64-pc-windows-msvc.zip",
+     "size": 30708933,
+     "downloads": 11
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "zword-v0.2.0-aarch64-unknown-linux-gnu.tar.gz",
+     "size": 29016322,
+     "downloads": 16
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "zword-v0.2.0-x86_64-apple-darwin.tar.gz",
+     "size": 30702641,
+     "downloads": 13
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "zword-v0.2.0-x86_64-pc-windows-msvc.zip",
+     "size": 32942235,
+     "downloads": 200
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "zword-v0.2.0-x86_64-unknown-linux-gnu.tar.gz",
+     "size": 31146993,
+     "downloads": 82
+    }
+   ],
+   "top_level": 26,
+   "commit_email_domain": "users.noreply.github.com",
+   "owner_since": "2021-07-07T14:44:16Z",
+   "owner_repos": 9
+  },
+  {
+   "full": "QwinkleTee/fastsh",
+   "stars": 1685,
+   "forks": 101,
+   "assets": [
+    {
+     "tag": "v1.4.2",
+     "name": "fastsh-windows-arm64.exe",
+     "size": 13597696,
+     "downloads": 55
+    },
+    {
+     "tag": "v1.4.2",
+     "name": "fastsh-windows-x86_64.exe",
+     "size": 15497216,
+     "downloads": 1262
+    },
+    {
+     "tag": "v1.4.2",
+     "name": "SHA256SUMS.txt",
+     "size": 183,
+     "downloads": 768
+    },
+    {
+     "tag": "v1.4.2",
+     "name": "THIRD_PARTY_LICENSES.txt",
+     "size": 17564,
+     "downloads": 37
+    },
+    {
+     "tag": "v1.4.1",
+     "name": "fastsh-windows-x86_64.exe",
+     "size": 15496192,
+     "downloads": 75
+    },
+    {
+     "tag": "v1.4.1",
+     "name": "SHA256SUMS.txt",
+     "size": 92,
+     "downloads": 53
+    },
+    {
+     "tag": "v1.4.1",
+     "name": "THIRD_PARTY_LICENSES.txt",
+     "size": 17380,
+     "downloads": 5
+    },
+    {
+     "tag": "v1.4.0",
+     "name": "fastsh-windows-x86_64.exe",
+     "size": 14743040,
+     "downloads": 2643
+    },
+    {
+     "tag": "v1.4.0",
+     "name": "SHA256SUMS.txt",
+     "size": 92,
+     "downloads": 1758
+    },
+    {
+     "tag": "v1.4.0",
+     "name": "THIRD_PARTY_LICENSES.txt",
+     "size": 17380,
+     "downloads": 95
+    },
+    {
+     "tag": "v1.3.0",
+     "name": "fastsh-windows-x86_64.exe",
+     "size": 14178816,
+     "downloads": 303
+    },
+    {
+     "tag": "v1.3.0",
+     "name": "SHA256SUMS.txt",
+     "size": 93,
+     "downloads": 229
+    },
+    {
+     "tag": "v1.3.0",
+     "name": "THIRD_PARTY_LICENSES.txt",
+     "size": 17612,
+     "downloads": 13
+    },
+    {
+     "tag": "v1.2.0",
+     "name": "fastsh-windows-x86_64.exe",
+     "size": 13837312,
+     "downloads": 942
+    },
+    {
+     "tag": "v1.2.0",
+     "name": "SHA256SUMS.txt",
+     "size": 93,
+     "downloads": 678
+    },
+    {
+     "tag": "v1.2.0",
+     "name": "THIRD_PARTY_LICENSES.txt",
+     "size": 17612,
+     "downloads": 48
+    },
+    {
+     "tag": "v1.1.0",
+     "name": "fastsh-windows-x86_64.exe",
+     "size": 13665280,
+     "downloads": 1564
+    },
+    {
+     "tag": "v1.1.0",
+     "name": "SHA256SUMS.txt",
+     "size": 93,
+     "downloads": 1249
+    },
+    {
+     "tag": "v1.1.0",
+     "name": "THIRD_PARTY_LICENSES.txt",
+     "size": 17612,
+     "downloads": 98
+    }
+   ],
+   "top_level": 19,
+   "commit_email_domain": "gmail.com",
+   "owner_since": "2025-09-30T08:10:29Z",
+   "owner_repos": 4
+  },
+  {
+   "full": "atomsprout/vphone-windows",
+   "stars": 1598,
+   "forks": 165,
+   "assets": [
+    {
+     "tag": "v0.5.8",
+     "name": "metal2vulkan-0.5.8-source.tar.gz",
+     "size": 282281341,
+     "downloads": 10
+    },
+    {
+     "tag": "v0.5.8",
+     "name": "qemu-vphone-0.5.8-source.tar.gz",
+     "size": 30210005,
+     "downloads": 4
+    },
+    {
+     "tag": "v0.5.8",
+     "name": "reims-vgpu-0.5.8-source.tar.gz",
+     "size": 35128957,
+     "downloads": 4
+    },
+    {
+     "tag": "v0.5.8",
+     "name": "vphone-windows-0.5.8-setup.exe",
+     "size": 82108147,
+     "downloads": 210
+    },
+    {
+     "tag": "v0.5.8",
+     "name": "vphone-wsl-tools-x86_64.tar.zst",
+     "size": 96313887,
+     "downloads": 43
+    },
+    {
+     "tag": "v0.5.8",
+     "name": "vphone-wsl-tools-x86_64.tar.zst.sha256",
+     "size": 98,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.5.7",
+     "name": "metal2vulkan-0.5.7-source.tar.gz",
+     "size": 282281473,
+     "downloads": 60
+    },
+    {
+     "tag": "v0.5.7",
+     "name": "qemu-vphone-0.5.7-source.tar.gz",
+     "size": 30210053,
+     "downloads": 30
+    },
+    {
+     "tag": "v0.5.7",
+     "name": "reims-vgpu-0.5.7-source.tar.gz",
+     "size": 35128966,
+     "downloads": 25
+    },
+    {
+     "tag": "v0.5.7",
+     "name": "vphone-windows-0.5.7-setup.exe",
+     "size": 82096670,
+     "downloads": 914
+    },
+    {
+     "tag": "v0.5.6",
+     "name": "metal2vulkan-0.5.6-source.tar.gz",
+     "size": 282283364,
+     "downloads": 20
+    },
+    {
+     "tag": "v0.5.6",
+     "name": "qemu-vphone-0.5.6-source.tar.gz",
+     "size": 30209442,
+     "downloads": 11
+    },
+    {
+     "tag": "v0.5.6",
+     "name": "reims-vgpu-0.5.6-source.tar.gz",
+     "size": 35129047,
+     "downloads": 10
+    },
+    {
+     "tag": "v0.5.6",
+     "name": "vphone-windows-0.5.6-setup.exe",
+     "size": 82132405,
+     "downloads": 346
+    },
+    {
+     "tag": "v0.5.5",
+     "name": "metal2vulkan-0.5.5-source.tar.gz",
+     "size": 282283053,
+     "downloads": 17
+    },
+    {
+     "tag": "v0.5.5",
+     "name": "qemu-vphone-0.5.5-source.tar.gz",
+     "size": 30198308,
+     "downloads": 9
+    },
+    {
+     "tag": "v0.5.5",
+     "name": "reims-vgpu-0.5.5-source.tar.gz",
+     "size": 35129151,
+     "downloads": 8
+    },
+    {
+     "tag": "v0.5.5",
+     "name": "vphone-windows-0.5.5-setup.exe",
+     "size": 82229134,
+     "downloads": 288
+    },
+    {
+     "tag": "v0.5.4",
+     "name": "metal2vulkan-0.5.4-source.tar.gz",
+     "size": 282270886,
+     "downloads": 8
+    },
+    {
+     "tag": "v0.5.4",
+     "name": "qemu-vphone-0.5.4-source.tar.gz",
+     "size": 30197864,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.5.4",
+     "name": "reims-vgpu-0.5.4-source.tar.gz",
+     "size": 35129538,
+     "downloads": 4
+    },
+    {
+     "tag": "v0.5.4",
+     "name": "vphone-windows-0.5.4-setup.exe",
+     "size": 82173736,
+     "downloads": 107
+    },
+    {
+     "tag": "v0.5.3",
+     "name": "metal2vulkan-0.5.3-source.tar.gz",
+     "size": 282270870,
+     "downloads": 39
+    },
+    {
+     "tag": "v0.5.3",
+     "name": "qemu-vphone-0.5.3-source.tar.gz",
+     "size": 30197836,
+     "downloads": 26
+    },
+    {
+     "tag": "v0.5.3",
+     "name": "reims-vgpu-0.5.3-source.tar.gz",
+     "size": 35129488,
+     "downloads": 16
+    },
+    {
+     "tag": "v0.5.3",
+     "name": "vphone-windows-0.5.3-setup.exe",
+     "size": 82181466,
+     "downloads": 670
+    },
+    {
+     "tag": "v0.5.2",
+     "name": "metal2vulkan-0.5.2-source.tar.gz",
+     "size": 282270863,
+     "downloads": 34
+    },
+    {
+     "tag": "v0.5.2",
+     "name": "qemu-vphone-0.5.2-source.tar.gz",
+     "size": 30197781,
+     "downloads": 22
+    },
+    {
+     "tag": "v0.5.2",
+     "name": "reims-vgpu-0.5.2-source.tar.gz",
+     "size": 35129445,
+     "downloads": 23
+    },
+    {
+     "tag": "v0.5.2",
+     "name": "vphone-windows-0.5.2-setup.exe",
+     "size": 82149514,
+     "downloads": 734
+    },
+    {
+     "tag": "v0.5.1",
+     "name": "metal2vulkan-0.5.1-source.tar.gz",
+     "size": 282271210,
+     "downloads": 70
+    },
+    {
+     "tag": "v0.5.1",
+     "name": "qemu-vphone-0.5.1-source.tar.gz",
+     "size": 30196647,
+     "downloads": 8
+    },
+    {
+     "tag": "v0.5.1",
+     "name": "reims-vgpu-0.5.1-source.tar.gz",
+     "size": 35120137,
+     "downloads": 4
+    },
+    {
+     "tag": "v0.5.1",
+     "name": "vphone-windows-0.5.1-setup.exe",
+     "size": 81519100,
+     "downloads": 36
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "metal2vulkan-0.5.0-source.tar.gz",
+     "size": 282270995,
+     "downloads": 9
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "qemu-vphone-0.5.0-source.tar.gz",
+     "size": 30195433,
+     "downloads": 5
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "reims-vgpu-0.5.0-source.tar.gz",
+     "size": 35120264,
+     "downloads": 7
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "vphone-windows-0.5.0-setup.exe",
+     "size": 81513308,
+     "downloads": 87
+    },
+    {
+     "tag": "v0.4.1",
+     "name": "metal2vulkan-0.4.1-source.tar.gz",
+     "size": 282270997,
+     "downloads": 24
+    },
+    {
+     "tag": "v0.4.1",
+     "name": "qemu-vphone-0.4.1-source.tar.gz",
+     "size": 30195377,
+     "downloads": 20
+    },
+    {
+     "tag": "v0.4.1",
+     "name": "reims-vgpu-0.4.1-source.tar.gz",
+     "size": 35120074,
+     "downloads": 16
+    },
+    {
+     "tag": "v0.4.1",
+     "name": "vphone-windows-0.4.1-setup.exe",
+     "size": 82051746,
+     "downloads": 165
+    },
+    {
+     "tag": "v0.4.0",
+     "name": "metal2vulkan-0.4.0-source.tar.gz",
+     "size": 282271079,
+     "downloads": 7
+    },
+    {
+     "tag": "v0.4.0",
+     "name": "qemu-vphone-0.4.0-source.tar.gz",
+     "size": 30195554,
+     "downloads": 4
+    },
+    {
+     "tag": "v0.4.0",
+     "name": "reims-vgpu-0.4.0-source.tar.gz",
+     "size": 35120112,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.4.0",
+     "name": "vphone-windows-0.4.0-setup.exe",
+     "size": 82028898,
+     "downloads": 87
+    },
+    {
+     "tag": "v0.4.0",
+     "name": "vphone-wsl-tools-x86_64.tar.zst",
+     "size": 95986987,
+     "downloads": 719
+    },
+    {
+     "tag": "v0.4.0",
+     "name": "vphone-wsl-tools-x86_64.tar.zst.sha256",
+     "size": 98,
+     "downloads": 5
+    },
+    {
+     "tag": "v0.3.3",
+     "name": "metal2vulkan-0.3.3-source.tar.gz",
+     "size": 282272013,
+     "downloads": 19
+    },
+    {
+     "tag": "v0.3.3",
+     "name": "qemu-vphone-0.3.3-source.tar.gz",
+     "size": 30195475,
+     "downloads": 16
+    },
+    {
+     "tag": "v0.3.3",
+     "name": "reims-vgpu-0.3.3-source.tar.gz",
+     "size": 35120137,
+     "downloads": 12
+    },
+    {
+     "tag": "v0.3.3",
+     "name": "vphone-windows-0.3.3-setup.exe",
+     "size": 82032863,
+     "downloads": 286
+    },
+    {
+     "tag": "v0.3.2",
+     "name": "metal2vulkan-0.3.2-source.tar.gz",
+     "size": 282271879,
+     "downloads": 22
+    },
+    {
+     "tag": "v0.3.2",
+     "name": "qemu-vphone-0.3.2-source.tar.gz",
+     "size": 30195404,
+     "downloads": 12
+    },
+    {
+     "tag": "v0.3.2",
+     "name": "reims-vgpu-0.3.2-source.tar.gz",
+     "size": 35120026,
+     "downloads": 7
+    },
+    {
+     "tag": "v0.3.2",
+     "name": "vphone-windows-0.3.2-setup.exe",
+     "size": 82047588,
+     "downloads": 344
+    },
+    {
+     "tag": "v0.3.1",
+     "name": "metal2vulkan-0.3.1-source.tar.gz",
+     "size": 282270520,
+     "downloads": 55
+    },
+    {
+     "tag": "v0.3.1",
+     "name": "qemu-vphone-0.3.1-source.tar.gz",
+     "size": 30195537,
+     "downloads": 35
+    },
+    {
+     "tag": "v0.3.1",
+     "name": "reims-vgpu-0.3.1-source.tar.gz",
+     "size": 35120020,
+     "downloads": 26
+    },
+    {
+     "tag": "v0.3.1",
+     "name": "vphone-windows-0.3.1-setup.exe",
+     "size": 82040371,
+     "downloads": 619
+    },
+    {
+     "tag": "v0.3.0",
+     "name": "metal2vulkan-0.3.0-source.tar.gz",
+     "size": 281971444,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.3.0",
+     "name": "qemu-vphone-0.3.0-source.tar.gz",
+     "size": 30096604,
+     "downloads": 14
+    },
+    {
+     "tag": "v0.3.0",
+     "name": "reims-vgpu-0.3.0-source.tar.gz",
+     "size": 35120172,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.3.0",
+     "name": "vphone-windows-0.3.0-setup.exe",
+     "size": 82036024,
+     "downloads": 213
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "metal2vulkan-0.2.0-source.tar.gz",
+     "size": 281968470,
+     "downloads": 8
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "qemu-vphone-0.2.0-source.tar.gz",
+     "size": 30096602,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "reims-vgpu-0.2.0-source.tar.gz",
+     "size": 35119061,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "vphone-windows-0.2.0-setup.exe",
+     "size": 82008032,
+     "downloads": 103
+    },
+    {
+     "tag": "v0.1.1",
+     "name": "metal2vulkan-0.1.1-source.tar.gz",
+     "size": 281970192,
+     "downloads": 65
+    },
+    {
+     "tag": "v0.1.1",
+     "name": "qemu-vphone-0.1.1-source.tar.gz",
+     "size": 30096515,
+     "downloads": 48
+    },
+    {
+     "tag": "v0.1.1",
+     "name": "reims-vgpu-0.1.1-source.tar.gz",
+     "size": 35118486,
+     "downloads": 39
+    },
+    {
+     "tag": "v0.1.1",
+     "name": "vphone-windows-0.1.1-setup.exe",
+     "size": 81892048,
+     "downloads": 1097
+    },
+    {
+     "tag": "v0.1.0",
+     "name": "metal2vulkan-0.1.0-source.tar.gz",
+     "size": 281970765,
+     "downloads": 3
+    },
+    {
+     "tag": "v0.1.0",
+     "name": "qemu-vphone-0.1.0-source.tar.gz",
+     "size": 30096602,
+     "downloads": 3
+    },
+    {
+     "tag": "v0.1.0",
+     "name": "reims-vgpu-0.1.0-source.tar.gz",
+     "size": 35119451,
+     "downloads": 5
+    },
+    {
+     "tag": "v0.1.0",
+     "name": "vphone-windows-0.1.0-setup.exe",
+     "size": 81879398,
+     "downloads": 12
+    }
+   ],
+   "top_level": 18,
+   "commit_email_domain": "live.com",
+   "owner_since": "2026-11-12T03:59:56Z",
+   "owner_repos": 17
+  },
+  {
+   "full": "google-deepmind/formal-papers",
+   "stars": 1475,
+   "forks": 172,
+   "assets": [],
+   "top_level": 17,
+   "commit_email_domain": "google.com",
+   "owner_since": "2014-08-30T05:33:51Z",
+   "owner_repos": 472
+  },
+  {
+   "full": "liebridunin1973/meshmuse",
+   "stars": 1419,
+   "forks": 19,
+   "assets": [
+    {
+     "tag": "v1.0.0",
+     "name": "meshmuse.zip",
+     "size": 12846991,
+     "downloads": 1303
+    }
+   ],
+   "top_level": 3,
+   "commit_email_domain": "rambler.ru",
+   "owner_since": "2026-11-11T01:42:44Z",
+   "owner_repos": 1
+  },
+  {
+   "full": "datawhalechina/how-agentic",
+   "stars": 1383,
+   "forks": 134,
+   "assets": [
+    {
+     "tag": "V1.0.0",
+     "name": "How-Agentic-EN-V1.0.0-20261209.pdf",
+     "size": 39591800,
+     "downloads": 37
+    },
+    {
+     "tag": "V1.0.0",
+     "name": "How-Agentic-V1.0.0-20261209.pdf",
+     "size": 40404399,
+     "downloads": 225
+    }
+   ],
+   "top_level": 12,
+   "commit_email_domain": "126.com",
+   "owner_since": "2018-12-21T11:17:27Z",
+   "owner_repos": 234
+  },
+  {
+   "full": "MiniMax-AI/MiniMax-M4",
+   "stars": 1262,
+   "forks": 57,
+   "assets": [],
+   "top_level": 3,
+   "commit_email_domain": "minimaxi.com",
+   "owner_since": "2025-01-14T04:26:10Z",
+   "owner_repos": 45
+  },
+  {
+   "full": "RX-003/g1-multiline-research",
+   "stars": 1259,
+   "forks": 487,
+   "assets": [
+    {
+     "tag": "v0.1.0",
+     "name": "g1-docs-v0.1.0.zip",
+     "size": 18346,
+     "downloads": 2720
+    },
+    {
+     "tag": "v0.1.0",
+     "name": "g1-tool-v0.1.0.zip",
+     "size": 41153,
+     "downloads": 3664
+    }
+   ],
+   "top_level": 6,
+   "commit_email_domain": "users.noreply.github.com",
+   "owner_since": "2021-03-31T07:40:33Z",
+   "owner_repos": 1
+  },
+  {
+   "full": "EL4CTEO/rust-blender-mcp",
+   "stars": 1157,
+   "forks": 89,
+   "assets": [
+    {
+     "tag": "v0.5.5",
+     "name": "bmcp_bridge-linux-arm64.so",
+     "size": 5248824,
+     "downloads": 7
+    },
+    {
+     "tag": "v0.5.5",
+     "name": "bmcp_bridge-linux-x64.so",
+     "size": 6420736,
+     "downloads": 30
+    },
+    {
+     "tag": "v0.5.5",
+     "name": "bmcp_bridge-macos-x64.so",
+     "size": 5889856,
+     "downloads": 11
+    },
+    {
+     "tag": "v0.5.5",
+     "name": "bmcp_bridge-windows-x64.pyd",
+     "size": 8412160,
+     "downloads": 73
+    },
+    {
+     "tag": "v0.5.5",
+     "name": "rust-blender-mcp-aarch64-unknown-linux-gnu.tar.gz",
+     "size": 6094778,
+     "downloads": 15
+    },
+    {
+     "tag": "v0.5.5",
+     "name": "rust-blender-mcp-x86_64-apple-darwin.tar.gz",
+     "size": 6379774,
+     "downloads": 14
+    },
+    {
+     "tag": "v0.5.5",
+     "name": "rust-blender-mcp-x86_64-pc-windows-msvc.zip",
+     "size": 6673923,
+     "downloads": 196
+    },
+    {
+     "tag": "v0.5.5",
+     "name": "rust-blender-mcp-x86_64-unknown-linux-gnu.tar.gz",
+     "size": 6590281,
+     "downloads": 40
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "bmcp_bridge-linux-arm64.so",
+     "size": 5183288,
+     "downloads": 22
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "bmcp_bridge-linux-x64.so",
+     "size": 6235208,
+     "downloads": 76
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "bmcp_bridge-macos-arm64.so",
+     "size": 5195920,
+     "downloads": 88
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "bmcp_bridge-macos-x64.so",
+     "size": 5713296,
+     "downloads": 21
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "bmcp_bridge-windows-x64.pyd",
+     "size": 8180736,
+     "downloads": 129
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "rust-blender-mcp-aarch64-apple-darwin.tar.gz",
+     "size": 5821534,
+     "downloads": 96
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "rust-blender-mcp-aarch64-unknown-linux-gnu.tar.gz",
+     "size": 5933655,
+     "downloads": 29
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "rust-blender-mcp-x86_64-apple-darwin.tar.gz",
+     "size": 6157045,
+     "downloads": 16
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "rust-blender-mcp-x86_64-pc-windows-msvc.zip",
+     "size": 6416376,
+     "downloads": 325
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "rust-blender-mcp-x86_64-unknown-linux-gnu.tar.gz",
+     "size": 6389190,
+     "downloads": 110
+    },
+    {
+     "tag": "v0.2.3",
+     "name": "bmcp_bridge-linux-arm64.so",
+     "size": 2561744,
+     "downloads": 7
+    },
+    {
+     "tag": "v0.2.3",
+     "name": "bmcp_bridge-linux-x64.so",
+     "size": 2937120,
+     "downloads": 53
+    },
+    {
+     "tag": "v0.2.3",
+     "name": "bmcp_bridge-macos-arm64.so",
+     "size": 2563184,
+     "downloads": 39
+    },
+    {
+     "tag": "v0.2.3",
+     "name": "bmcp_bridge-macos-x64.so",
+     "size": 2673352,
+     "downloads": 11
+    },
+    {
+     "tag": "v0.2.3",
+     "name": "bmcp_bridge-windows-x64.pyd",
+     "size": 3339264,
+     "downloads": 124
+    },
+    {
+     "tag": "v0.2.3",
+     "name": "rust-blender-mcp-aarch64-apple-darwin.tar.gz",
+     "size": 4224161,
+     "downloads": 53
+    },
+    {
+     "tag": "v0.2.3",
+     "name": "rust-blender-mcp-aarch64-unknown-linux-gnu.tar.gz",
+     "size": 4330886,
+     "downloads": 18
+    },
+    {
+     "tag": "v0.2.3",
+     "name": "rust-blender-mcp-x86_64-apple-darwin.tar.gz",
+     "size": 4449728,
+     "downloads": 11
+    },
+    {
+     "tag": "v0.2.3",
+     "name": "rust-blender-mcp-x86_64-pc-windows-msvc.zip",
+     "size": 4504676,
+     "downloads": 368
+    },
+    {
+     "tag": "v0.2.3",
+     "name": "rust-blender-mcp-x86_64-unknown-linux-gnu.tar.gz",
+     "size": 4628412,
+     "downloads": 79
+    },
+    {
+     "tag": "v0.2.2",
+     "name": "bmcp_bridge-linux-arm64.so",
+     "size": 2561744,
+     "downloads": 7
+    },
+    {
+     "tag": "v0.2.2",
+     "name": "bmcp_bridge-linux-x64.so",
+     "size": 2920568,
+     "downloads": 8
+    },
+    {
+     "tag": "v0.2.2",
+     "name": "bmcp_bridge-macos-arm64.so",
+     "size": 2530000,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.2.2",
+     "name": "bmcp_bridge-macos-x64.so",
+     "size": 2656912,
+     "downloads": 7
+    },
+    {
+     "tag": "v0.2.2",
+     "name": "bmcp_bridge-windows-x64.pyd",
+     "size": 3335168,
+     "downloads": 14
+    },
+    {
+     "tag": "v0.2.2",
+     "name": "rust-blender-mcp-aarch64-apple-darwin.tar.gz",
+     "size": 4212774,
+     "downloads": 13
+    },
+    {
+     "tag": "v0.2.2",
+     "name": "rust-blender-mcp-aarch64-unknown-linux-gnu.tar.gz",
+     "size": 4320085,
+     "downloads": 12
+    },
+    {
+     "tag": "v0.2.2",
+     "name": "rust-blender-mcp-x86_64-apple-darwin.tar.gz",
+     "size": 4441754,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.2.2",
+     "name": "rust-blender-mcp-x86_64-pc-windows-msvc.zip",
+     "size": 4505565,
+     "downloads": 65
+    },
+    {
+     "tag": "v0.2.2",
+     "name": "rust-blender-mcp-x86_64-unknown-linux-gnu.tar.gz",
+     "size": 4618837,
+     "downloads": 17
+    },
+    {
+     "tag": "v0.2.1",
+     "name": "bmcp_bridge-linux-arm64.so",
+     "size": 2561712,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.2.1",
+     "name": "bmcp_bridge-linux-x64.so",
+     "size": 2936896,
+     "downloads": 9
+    },
+    {
+     "tag": "v0.2.1",
+     "name": "bmcp_bridge-macos-arm64.so",
+     "size": 2546592,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.2.1",
+     "name": "bmcp_bridge-macos-x64.so",
+     "size": 2665160,
+     "downloads": 5
+    },
+    {
+     "tag": "v0.2.1",
+     "name": "bmcp_bridge-windows-x64.pyd",
+     "size": 3366400,
+     "downloads": 12
+    },
+    {
+     "tag": "v0.2.1",
+     "name": "rust-blender-mcp-aarch64-apple-darwin.tar.gz",
+     "size": 4205080,
+     "downloads": 7
+    },
+    {
+     "tag": "v0.2.1",
+     "name": "rust-blender-mcp-aarch64-unknown-linux-gnu.tar.gz",
+     "size": 4303819,
+     "downloads": 4
+    },
+    {
+     "tag": "v0.2.1",
+     "name": "rust-blender-mcp-x86_64-apple-darwin.tar.gz",
+     "size": 4419431,
+     "downloads": 5
+    },
+    {
+     "tag": "v0.2.1",
+     "name": "rust-blender-mcp-x86_64-pc-windows-msvc.zip",
+     "size": 4523839,
+     "downloads": 21
+    },
+    {
+     "tag": "v0.2.1",
+     "name": "rust-blender-mcp-x86_64-unknown-linux-gnu.tar.gz",
+     "size": 4608336,
+     "downloads": 8
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "bmcp_bridge-linux-arm64.so",
+     "size": 2561704,
+     "downloads": 1
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "bmcp_bridge-linux-x64.so",
+     "size": 2924976,
+     "downloads": 1
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "bmcp_bridge-macos-arm64.so",
+     "size": 2530064,
+     "downloads": 1
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "bmcp_bridge-macos-x64.so",
+     "size": 2656944,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "bmcp_bridge-windows-x64.pyd",
+     "size": 3347456,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "rust-blender-mcp-aarch64-apple-darwin.tar.gz",
+     "size": 4145697,
+     "downloads": 1
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "rust-blender-mcp-aarch64-unknown-linux-gnu.tar.gz",
+     "size": 4253670,
+     "downloads": 1
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "rust-blender-mcp-x86_64-apple-darwin.tar.gz",
+     "size": 4359751,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "rust-blender-mcp-x86_64-pc-windows-msvc.zip",
+     "size": 4459624,
+     "downloads": 1
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "rust-blender-mcp-x86_64-unknown-linux-gnu.tar.gz",
+     "size": 4568511,
+     "downloads": 1
+    }
+   ],
+   "top_level": 11,
+   "commit_email_domain": "t",
+   "owner_since": "2025-06-07T14:31:47Z",
+   "owner_repos": 21
+  },
+  {
+   "full": "shengshu-ai/Vidu-S3",
+   "stars": 1133,
+   "forks": 162,
+   "assets": [
+    {
+     "tag": "attention-wheels-cu130-cp314-v2",
+     "name": "flash_attn-2.8.3.post2-cp314-cp314-linux_x86_64.whl",
+     "size": 240269141,
+     "downloads": 2289
+    },
+    {
+     "tag": "attention-wheels-cu130-cp314-v2",
+     "name": "sageattention-2.2.0-cp314-cp314-linux_x86_64.whl",
+     "size": 39542524,
+     "downloads": 1756
+    }
+   ],
+   "top_level": 14,
+   "commit_email_domain": "users.noreply.github.com",
+   "owner_since": "2023-05-11T04:04:37Z",
+   "owner_repos": 17
+  },
+  {
+   "full": "nvdriver/nvdriver-windows",
+   "stars": 1080,
+   "forks": 58,
+   "assets": [
+    {
+     "tag": "v0.2.0",
+     "name": "nvdriver-windows-v0.2.0-win64.msi",
+     "size": 618496,
+     "downloads": 425
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "nvdriver-windows-v0.2.0-win64.zip",
+     "size": 100567,
+     "downloads": 181
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "SHA256SUMS.txt",
+     "size": 457,
+     "downloads": 19
+    }
+   ],
+   "top_level": 26,
+   "commit_email_domain": "gmail.com",
+   "owner_since": "2026-12-04T02:11:10Z",
+   "owner_repos": 4
+  },
+  {
+   "full": "DimitriFourny/vibeOS",
+   "stars": 973,
+   "forks": 117,
+   "assets": [],
+   "top_level": 15,
+   "commit_email_domain": "gmail.com",
+   "owner_since": "2016-03-05T08:23:25Z",
+   "owner_repos": 27
+  },
+  {
+   "full": "BilibiliSponsorBlock/plugin",
+   "stars": 945,
+   "forks": 62,
+   "assets": [
+    {
+     "tag": "v0.25.0",
+     "name": "ChromeExtension.crx",
+     "size": 957159,
+     "downloads": 364
+    },
+    {
+     "tag": "v0.25.0",
+     "name": "FirefoxExtension.zip",
+     "size": 956634,
+     "downloads": 59
+    },
+    {
+     "tag": "v0.25.0",
+     "name": "Safari-macOS-universal.dmg",
+     "size": 1633628,
+     "downloads": 11
+    },
+    {
+     "tag": "v0.19.6",
+     "name": "ChromeExtension.crx",
+     "size": 3105462,
+     "downloads": 107
+    },
+    {
+     "tag": "v0.19.6",
+     "name": "FirefoxExtension.zip",
+     "size": 3104935,
+     "downloads": 26
+    },
+    {
+     "tag": "v0.19.6",
+     "name": "Safari-macOS-universal.dmg",
+     "size": 4150644,
+     "downloads": 4
+    },
+    {
+     "tag": "v0.19.5",
+     "name": "ChromeExtension.crx",
+     "size": 3101720,
+     "downloads": 5
+    },
+    {
+     "tag": "v0.19.5",
+     "name": "FirefoxExtension.zip",
+     "size": 3101193,
+     "downloads": 3
+    },
+    {
+     "tag": "v0.19.5",
+     "name": "Safari-macOS-universal.dmg",
+     "size": 4144899,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.19.4",
+     "name": "ChromeExtension.crx",
+     "size": 3098463,
+     "downloads": 3
+    },
+    {
+     "tag": "v0.19.4",
+     "name": "FirefoxExtension.zip",
+     "size": 3097936,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.19.4",
+     "name": "Safari-macOS-universal.dmg",
+     "size": 4141726,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.19.3",
+     "name": "ChromeExtension.crx",
+     "size": 3085713,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.19.3",
+     "name": "ChromeExtension.zip",
+     "size": 3085120,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.19.3",
+     "name": "FirefoxExtension.zip",
+     "size": 3085186,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.19.3",
+     "name": "Safari-macOS-universal.dmg",
+     "size": 4125508,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.19.2",
+     "name": "chrome-store-0.19.2.crx",
+     "size": 3062710,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.19.2",
+     "name": "chrome-store-0.19.2.zip",
+     "size": 3062509,
+     "downloads": 3
+    },
+    {
+     "tag": "v0.19.2",
+     "name": "ChromeExtension.zip",
+     "size": 3061482,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.19.2",
+     "name": "EdgeExtension.zip",
+     "size": 3035211,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.19.2",
+     "name": "firefox-store-0.19.2.zip",
+     "size": 3062586,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.19.2",
+     "name": "FirefoxExtension.zip",
+     "size": 3061548,
+     "downloads": 2
+    },
+    {
+     "tag": "0.19.0",
+     "name": "ChromeExtension.zip",
+     "size": 3056573,
+     "downloads": 2
+    },
+    {
+     "tag": "0.19.0",
+     "name": "EdgeExtension.zip",
+     "size": 3030302,
+     "downloads": 2
+    },
+    {
+     "tag": "0.19.0",
+     "name": "FirefoxExtension.zip",
+     "size": 3056615,
+     "downloads": 2
+    }
+   ],
+   "top_level": 30,
+   "commit_email_domain": "outlook.com",
+   "owner_since": "2026-12-05T08:19:57Z",
+   "owner_repos": 4
+  },
+  {
+   "full": "Aditya1404Sal/wasmdroid",
+   "stars": 945,
+   "forks": 100,
+   "assets": [],
+   "top_level": 10,
+   "commit_email_domain": "gmail.com",
+   "owner_since": "2021-09-24T16:55:46Z",
+   "owner_repos": 106
+  },
+  {
+   "full": "sarvarbekabdupattoyev/dictator-win",
+   "stars": 821,
+   "forks": 7,
+   "assets": [
+    {
+     "tag": "v0.6.1",
+     "name": "Dictator-Setup-0.6.1.exe",
+     "size": 4387607,
+     "downloads": 94
+    },
+    {
+     "tag": "v0.6.1",
+     "name": "SHA256SUMS.txt",
+     "size": 92,
+     "downloads": 28
+    },
+    {
+     "tag": "v0.6.1",
+     "name": "SHA256SUMS.txt.sig",
+     "size": 90,
+     "downloads": 15
+    },
+    {
+     "tag": "v0.6.0",
+     "name": "Dictator-Setup-0.6.0.exe",
+     "size": 4384312,
+     "downloads": 116
+    },
+    {
+     "tag": "v0.6.0",
+     "name": "SHA256SUMS.txt",
+     "size": 92,
+     "downloads": 33
+    },
+    {
+     "tag": "v0.6.0",
+     "name": "SHA256SUMS.txt.sig",
+     "size": 90,
+     "downloads": 10
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "Dictator-Setup-0.5.0.exe",
+     "size": 4332362,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "SHA256SUMS.txt",
+     "size": 92,
+     "downloads": 3
+    },
+    {
+     "tag": "v0.5.0",
+     "name": "SHA256SUMS.txt.sig",
+     "size": 90,
+     "downloads": 1
+    },
+    {
+     "tag": "v0.4.0",
+     "name": "Dictator-Setup-0.4.0.exe",
+     "size": 4235285,
+     "downloads": 3
+    },
+    {
+     "tag": "v0.4.0",
+     "name": "SHA256SUMS.txt",
+     "size": 92,
+     "downloads": 4
+    },
+    {
+     "tag": "v0.4.0",
+     "name": "SHA256SUMS.txt.sig",
+     "size": 90,
+     "downloads": 1
+    },
+    {
+     "tag": "v0.3.0",
+     "name": "Dictator-Setup-0.3.0.exe",
+     "size": 4222373,
+     "downloads": 6
+    },
+    {
+     "tag": "v0.3.0",
+     "name": "SHA256SUMS.txt",
+     "size": 92,
+     "downloads": 12
+    },
+    {
+     "tag": "v0.3.0",
+     "name": "SHA256SUMS.txt.sig",
+     "size": 90,
+     "downloads": 2
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "Dictator-Setup-0.2.0.exe",
+     "size": 4048203,
+     "downloads": 5
+    },
+    {
+     "tag": "v0.2.0",
+     "name": "SHA256SUMS.txt",
+     "size": 92,
+     "downloads": 5
+    }
+   ],
+   "top_level": 23,
+   "commit_email_domain": "gmail.com",
+   "owner_since": "2020-05-07T15:44:09Z",
+   "owner_repos": 2
+  },
+  {
+   "full": "bunnymarcus/nano-banana-3-api",
+   "stars": 801,
+   "forks": 133,
+   "assets": [],
+   "top_level": 8,
+   "commit_email_domain": "runblob.io",
+   "owner_since": "2026-12-08T20:16:35Z",
+   "owner_repos": 1
+  },
+  {
+   "full": "aporiafox/AI-Xue",
+   "stars": 779,
+   "forks": 91,
+   "assets": [
+    {
+     "tag": "v1.1.2",
+     "name": "AI-Xue-Vol1.pdf",
+     "size": 11252381,
+     "downloads": 8
+    },
+    {
+     "tag": "v1.1.2",
+     "name": "AI-Xue-Vol2.pdf",
+     "size": 6133416,
+     "downloads": 13
+    },
+    {
+     "tag": "v1.1.2",
+     "name": "Foundations-of-AI-Vol2-EN.pdf",
+     "size": 5442981,
+     "downloads": 8
+    },
+    {
+     "tag": "v1.1.1",
+     "name": "AI-Xue-Vol1.pdf",
+     "size": 11252073,
+     "downloads": 757
+    },
+    {
+     "tag": "v1.1.1",
+     "name": "AI-Xue-Vol2.pdf",
+     "size": 6133446,
+     "downloads": 681
+    },
+    {
+     "tag": "v1.1.1",
+     "name": "Foundations-of-AI-Vol2-EN.pdf",
+     "size": 5442981,
+     "downloads": 262
+    },
+    {
+     "tag": "v1.1.0",
+     "name": "AI-Xue-Vol1.pdf",
+     "size": 11252073,
+     "downloads": 23
+    },
+    {
+     "tag": "v1.1.0",
+     "name": "AI-Xue-Vol2.pdf",
+     "size": 6133446,
+     "downloads": 26
+    },
+    {
+     "tag": "v1.1.0",
+     "name": "Foundations-of-AI-Vol2-EN.pdf",
+     "size": 5442981,
+     "downloads": 12
+    },
+    {
+     "tag": "v1.0.0",
+     "name": "AI-Xue-Vol1.pdf",
+     "size": 11252073,
+     "downloads": 2842
+    },
+    {
+     "tag": "v1.0.0",
+     "name": "AI-Xue-Vol2.pdf",
+     "size": 6133446,
+     "downloads": 2377
+    }
+   ],
+   "top_level": 16,
+   "commit_email_domain": "163.com",
+   "owner_since": "2026-09-01T05:58:19Z",
+   "owner_repos": 1
+  },
+  {
+   "full": "vercel-labs/tui",
+   "stars": 730,
+   "forks": 31,
+   "assets": [],
+   "top_level": 21,
+   "commit_email_domain": "ctate.dev",
+   "owner_since": "2022-07-01T17:46:06Z",
+   "owner_repos": 400
+  },
+  {
+   "full": "NVlabs/nanolize",
+   "stars": 715,
+   "forks": 39,
+   "assets": [],
+   "top_level": 23,
+   "commit_email_domain": "users.noreply.github.com",
+   "owner_since": "2012-11-01T00:32:54Z",
+   "owner_repos": 536
+  },
+  {
+   "full": "onuncapca1973/patchmind-free-api-for-blender",
+   "stars": 713,
+   "forks": 7,
+   "assets": [
+    {
+     "tag": "v1.0.0",
+     "name": "patchmind-free-api-for-blender.zip",
+     "size": 12846991,
+     "downloads": 732
+    }
+   ],
+   "top_level": 3,
+   "commit_email_domain": "rambler.ru",
+   "owner_since": "2026-11-11T01:56:36Z",
+   "owner_repos": 1
+  },
+  {
+   "full": "righrasliastif1987/quadsmith",
+   "stars": 695,
+   "forks": 8,
+   "assets": [
+    {
+     "tag": "v1.0.0",
+     "name": "quadsmith.zip",
+     "size": 12846991,
+     "downloads": 741
+    }
+   ],
+   "top_level": 3,
+   "commit_email_domain": "rambler.ru",
+   "owner_since": "2026-11-11T02:00:58Z",
+   "owner_repos": 1
+  },
+  {
+   "full": "bigedpauprof1983/commonvault",
+   "stars": 678,
+   "forks": 8,
+   "assets": [
+    {
+     "tag": "v1.0.0",
+     "name": "commonvault.zip",
+     "size": 12846991,
+     "downloads": 733
+    }
+   ],
+   "top_level": 3,
+   "commit_email_domain": "rambler.ru",
+   "owner_since": "2026-11-11T01:50:57Z",
+   "owner_repos": 1
+  },
+  {
+   "full": "bruceblay/materia-ui",
+   "stars": 655,
+   "forks": 21,
+   "assets": [],
+   "top_level": 10,
+   "commit_email_domain": "gmail.com",
+   "owner_since": "2012-07-10T21:09:56Z",
+   "owner_repos": 23
+  }
+ ],
+ "clusters": {
+  "92": [
+   "QwinkleTee/fastsh",
+   "sarvarbekabdupattoyev/dictator-win"
+  ],
+  "12846991": [
+   "bigedpauprof1983/commonvault",
+   "liebridunin1973/meshmuse",
+   "onuncapca1973/patchmind-free-api-for-blender",
+   "righrasliastif1987/quadsmith"
+  ]
+ },
+ "thin": [
+  "liebridunin1973/meshmuse",
+  "MiniMax-AI/MiniMax-M4",
+  "onuncapca1973/patchmind-free-api-for-blender",
+  "righrasliastif1987/quadsmith",
+  "bigedpauprof1983/commonvault"
+ ]
+}
