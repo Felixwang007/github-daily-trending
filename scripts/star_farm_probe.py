@@ -10,11 +10,18 @@ Three independent probes (run them separately, they disagree on purpose):
   metadata  repo-level structure: forks==0 with huge stars, created→pushed lag, tree size
   readme    does the README ask you to execute something remote? (with word boundaries)
   events    star arrival shape from /repos/{r}/events WatchEvents
+  payload   do "unrelated" repos ship the exact same bytes? (release asset size + tree thinness)
+
+The payload probe was added 2026-12-10 after four Blender addons ranked #12/#27/#28/#29
+in a created:>7d star sort with four accounts created inside the same 18 minutes, zero
+source files, and four release zips of identical byte size. Star count alone never
+surfaced that; asset size did, and it costs 3 API calls per repo.
 
 Usage:
   python star_farm_probe.py metadata --days 8 --top 40
   python star_farm_probe.py readme   --days 8 --top 40
   python star_farm_probe.py events   --repos a/b c/d
+  python star_farm_probe.py payload  --days 8 --top 40
   python star_farm_probe.py selftest
 
 Requires the `gh` CLI (any authenticated token); no other dependencies.
@@ -178,6 +185,72 @@ def probe_events(repos):
     return out
 
 
+def cluster_payloads(rows):
+    """Group repos whose release assets share an exact byte size.
+
+    rows: [{"full": "o/r", "assets": [{"name": .., "size": ..}]}]
+    Returns {size: [repo, ...]} only for sizes claimed by >= 2 DISTINCT repos.
+    Same repo publishing two assets of one size is not a signal.
+    """
+    by_size = collections.defaultdict(set)
+    for r in rows:
+        for a in r.get("assets") or []:
+            size = a.get("size")
+            if isinstance(size, int) and size > 0:
+                by_size[size].add(r["full"])
+    return {s: sorted(v) for s, v in by_size.items() if len(v) >= 2}
+
+
+def probe_payload(days, top):
+    rows = probe_metadata(days, top)[0]
+    print("\npayload probe: release asset size clusters + tree thinness\n")
+    detail = []
+    for r in rows:
+        item = {"full": r["full"], "stars": r["stars"], "forks": r["forks"], "assets": [],
+                "top_level": None, "commit_email_domain": None,
+                "owner_since": None, "owner_repos": None}
+        try:
+            tree = gh(f"repos/{r['full']}/git/trees/HEAD")
+            item["top_level"] = len(tree.get("tree") or [])
+        except RuntimeError:
+            pass
+        try:
+            for rel in gh(f"repos/{r['full']}/releases"):
+                for a in rel.get("assets") or []:
+                    item["assets"].append({"tag": rel.get("tag_name"), "name": a.get("name"),
+                                           "size": a.get("size"), "downloads": a.get("download_count")})
+        except RuntimeError:
+            pass
+        try:
+            c = gh(f"repos/{r['full']}/commits?per_page=1")[0]["commit"]["author"]
+            m = re.search(r"@([\w.\-]+)", c.get("email") or "")
+            item["commit_email_domain"] = m.group(1) if m else None
+        except (RuntimeError, IndexError, KeyError):
+            pass
+        try:
+            owner = gh(f"users/{r['full'].split('/')[0]}")
+            item["owner_since"] = owner.get("created_at")
+            item["owner_repos"] = owner.get("public_repos")
+        except RuntimeError:
+            pass
+        detail.append(item)
+        time.sleep(0.15)
+
+    clusters = cluster_payloads(detail)
+    thin = [d["full"] for d in detail
+            if isinstance(d["top_level"], int) and d["top_level"] <= 4]
+    print(f"  repos sampled:            {len(detail)}")
+    print(f"  thin trees (<=4 entries): {len(thin)}  {thin}")
+    print(f"  shared asset sizes:       {len(clusters)}")
+    for size, repos in sorted(clusters.items(), key=lambda kv: -len(kv[1])):
+        print(f"    {size:>12} bytes  x{len(repos)}  {repos}")
+    print("\n  RULE (2 features, both cheap): thin tree AND shared asset size.")
+    print("  Either alone misfires: official orgs ship 3-entry repos too (weights-only")
+    print("  release repos), and unrelated repos can collide on size by coincidence.")
+    print("  Note: equal size is NOT equal content - hash the asset yourself first.")
+    return {"detail": detail, "clusters": {str(k): v for k, v in clusters.items()}, "thin": thin}
+
+
 # ---------------------------------------------------------------- selftest
 SELFTEST_CASES = [
     # (label, text, expected naive hit, expected corrected hit)
@@ -219,14 +292,39 @@ def selftest():
     fails += 0 if ok else 1
     print(f"  {'PASS' if ok else 'FAIL'}  URL_HOST counts repeats ({len(dom)}/2)")
 
-    print(f"\n{len(SELFTEST_CASES) + 5 - fails}/{len(SELFTEST_CASES) + 5} passed")
+    # cluster_payloads: the 2026-12-10 four-repo case, plus its two false-positive traps
+    cluster_cases = [
+        ("4 repos, one asset size 12846991 (the real 12-10 case)",
+         [{"full": f"u{i}/r{i}", "assets": [{"size": 12846991}]} for i in range(4)],
+         [12846991]),
+        ("one repo publishing two assets of the same size is NOT a cluster",
+         [{"full": "a/r", "assets": [{"size": 500}, {"size": 500}]}],
+         []),
+        ("two repos with different sizes",
+         [{"full": "a/r", "assets": [{"size": 500}]}, {"full": "b/r", "assets": [{"size": 501}]}],
+         []),
+        ("no assets at all (source-only repos)",
+         [{"full": "a/r", "assets": []}, {"full": "b/r", "assets": []}],
+         []),
+        ("size 0 / missing size must not group",
+         [{"full": "a/r", "assets": [{"size": 0}]}, {"full": "b/r", "assets": [{}]}],
+         []),
+    ]
+    for label, rows, want in cluster_cases:
+        got = sorted(cluster_payloads(rows))
+        ok = got == sorted(want)
+        fails += 0 if ok else 1
+        print(f"  {'PASS' if ok else 'FAIL'}  cluster_payloads -> {got}  {label}")
+
+    print(f"\n{len(SELFTEST_CASES) + 5 + len(cluster_cases) - fails}/"
+          f"{len(SELFTEST_CASES) + 5 + len(cluster_cases)} passed")
     return 0 if fails == 0 else 1
 
 
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("mode", choices=["metadata", "readme", "events", "selftest"])
+    ap.add_argument("mode", choices=["metadata", "readme", "events", "payload", "selftest"])
     ap.add_argument("--days", type=int, default=8)
     ap.add_argument("--top", type=int, default=40)
     ap.add_argument("--repos", nargs="*", default=[])
@@ -241,6 +339,8 @@ def main():
     elif a.mode == "readme":
         naive, real, domspam = probe_readme(a.days, a.top)
         payload = {"naive_hits": naive, "corrected": real, "domspam": domspam}
+    elif a.mode == "payload":
+        payload = probe_payload(a.days, a.top)
     else:
         if not a.repos:
             print("events mode needs --repos", file=sys.stderr)
